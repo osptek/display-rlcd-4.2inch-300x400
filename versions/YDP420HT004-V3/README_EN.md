@@ -49,6 +49,7 @@
 | CAD file | [`YDP420HT004-V3.dwg`](./cad/YDP420HT004-V3.dwg) |
 | CAD file | [`YDP420HT004-V3_外形图.pdf`](./cad/YDP420HT004-V3_%E5%A4%96%E5%BD%A2%E5%9B%BE.pdf) |
 | Adapter materials | [`SCH_2.9&4.2TP二合一转接板.pdf`](./adapter/SCH_2.9%264.2TP%E4%BA%8C%E5%90%88%E4%B8%80%E8%BD%AC%E6%8E%A5%E6%9D%BF.pdf) |
+| Adapter materials | [`YDP420HT004-V3转接板V1.0.pdf`](./adapter/YDP420HT004-V3%E8%BD%AC%E6%8E%A5%E6%9D%BFV1.0.pdf) |
 
 ## Repository layout
 
