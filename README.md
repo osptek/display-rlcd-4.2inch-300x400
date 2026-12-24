@@ -54,6 +54,8 @@
       <sub>ST7305 · SPI · 触摸 — · <a href="./versions/YDP420H001-V3/">完整资料 →</a></sub>
     </td>
     <td align="center" width="50%">
+      <a href="./versions/YDP420H004-V3/"><img alt="YDP420H004-V3" src="./versions/YDP420H004-V3/images/product.png" width="400" /></a>
+      <br>
       <b>YDP420H004-V3</b>
       <br>
       <sub>ST7305 · SPI · 触摸 — · <a href="./versions/YDP420H004-V3/">完整资料 →</a></sub>
