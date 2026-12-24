@@ -44,6 +44,7 @@
 | 分类 | 文件 |
 | ---- | ---- |
 | 规格文档 | [`ST_7306_V0_1_c30c3541a3.pdf`](./datasheets/ST_7306_V0_1_c30c3541a3.pdf) |
+| 规格文档 | [`DATA_SHEET_FT3269_Preliminary_V0.1_20210609.pdf`](./datasheets/DATA_SHEET_FT3269_Preliminary_V0.1_20210609.pdf) |
 | 规格文档 | [`YDP420HT005-V3.pdf`](./datasheets/YDP420HT005-V3.pdf) |
 | CAD 图纸 | [`YDP420HT005-V3.dwg`](./cad/YDP420HT005-V3.dwg) |
 | 转接板资料 | [`SCH_2.9&4.2TP二合一转接板.pdf`](./adapter/SCH_2.9%264.2TP%E4%BA%8C%E5%90%88%E4%B8%80%E8%BD%AC%E6%8E%A5%E6%9D%BF.pdf) |
