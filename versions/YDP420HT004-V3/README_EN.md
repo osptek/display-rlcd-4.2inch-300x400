@@ -45,6 +45,7 @@
 | ---- | ---- |
 | Datasheet | [`HSD 4.2” 300x400 Mono_转图说明.pdf`](./datasheets/HSD%204.2%E2%80%9D%20300x400%20Mono_%E8%BD%AC%E5%9B%BE%E8%AF%B4%E6%98%8E.pdf) |
 | Datasheet | [`ST7305_V1.2.pdf`](./datasheets/ST7305_V1.2.pdf) |
+| Datasheet | [`DATA_SHEET_FT3269_Preliminary_V0.1_20210609.pdf`](./datasheets/DATA_SHEET_FT3269_Preliminary_V0.1_20210609.pdf) |
 | Datasheet | [`YDP420HT004-V3.pdf`](./datasheets/YDP420HT004-V3.pdf) |
 | CAD file | [`YDP420HT004-V3.dwg`](./cad/YDP420HT004-V3.dwg) |
 | CAD file | [`YDP420HT004-V3_外形图.pdf`](./cad/YDP420HT004-V3_%E5%A4%96%E5%BD%A2%E5%9B%BE.pdf) |
